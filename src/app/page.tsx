@@ -308,7 +308,7 @@ export default function Home() {
           ].map((item) => (
             <div
               key={item[0]}
-              className="rounded-2xl border border-white/[0.08] bg-white/[0.025] p-7 transition hover:-translate-y-1 hover:border-violet-300/30"
+              className="group rounded-2xl border border-white/[0.08] bg-white/[0.025] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300/40 hover:shadow-[0_0_30px_rgba(167,139,250,0.15)] [@media(hover:none)]:border-violet-300/40 [@media(hover:none)]:bg-violet-400/[0.04] [@media(hover:none)]:shadow-[0_0_30px_rgba(167,139,250,0.15)]"
             >
               <span className="text-sm text-violet-300">{item[0]} /</span>
               <h3 className="mt-7 text-xl font-semibold">{item[1]}</h3>
@@ -320,6 +320,7 @@ export default function Home() {
 
 
 
+      
       {/* CO-FOUNDERS */}
       <section id="co-founders" className="px-6 py-24 md:px-12 lg:px-20">
         <div className="mx-auto max-w-6xl">
@@ -327,9 +328,11 @@ export default function Home() {
             <p className="mb-3 text-sm tracking-[0.3em] text-purple-300">
               THE PEOPLE BEHIND YASOVA
             </p>
+
             <h2 className="text-3xl font-semibold text-white md:text-5xl">
               Meet the Co-founders
             </h2>
+
             <p className="mt-4 text-gray-400">
               Two Minds. One Vision.
             </p>
@@ -338,7 +341,8 @@ export default function Home() {
           <div className="grid gap-10 md:grid-cols-2">
 
             {/* YASHASHREE */}
-            <div className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center transition-all duration-500 ease-out hover:-translate-y-3 hover:scale-[1.02] hover:border-purple-300/40 hover:shadow-[0_15px_45px_rgba(168,85,247,0.16)]">
+            <div className="group rounded-2xl border border-purple-300/40 bg-white/[0.04] p-6 text-center shadow-[0_0_30px_rgba(168,85,247,0.16)] transition-all duration-300 hover:-translate-y-2 hover:border-purple-300/60 hover:shadow-[0_15px_45px_rgba(168,85,247,0.25)]">
+
               <div className="relative mx-auto mb-6 h-[360px] w-[260px] overflow-hidden rounded-[50%] border border-purple-300/30 bg-white/5 shadow-[0_0_25px_rgba(168,85,247,0.12)]">
                 <Image
                   src="/founders/yashashree.jpeg"
@@ -379,7 +383,8 @@ export default function Home() {
             </div>
 
             {/* SOFIYA */}
-            <div className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center transition-all duration-500 ease-out hover:-translate-y-3 hover:scale-[1.02] hover:border-purple-300/40 hover:shadow-[0_15px_45px_rgba(168,85,247,0.16)]">
+            <div className="group rounded-2xl border border-purple-300/40 bg-white/[0.04] p-6 text-center shadow-[0_0_30px_rgba(168,85,247,0.16)] transition-all duration-300 hover:-translate-y-2 hover:border-purple-300/60 hover:shadow-[0_15px_45px_rgba(168,85,247,0.25)]">
+
               <div className="relative mx-auto mb-6 h-[360px] w-[260px] overflow-hidden rounded-[50%] border border-purple-300/30 bg-white/5 shadow-[0_0_25px_rgba(168,85,247,0.12)]">
                 <Image
                   src="/founders/sofiya.jpeg"
@@ -419,59 +424,6 @@ export default function Home() {
               </div>
             </div>
 
-          </div>
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section id="services" className="border-y border-white/[0.07] bg-[#0D0B14] py-28">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <div>
-              <p className="mb-5 text-xs font-semibold tracking-[0.3em] text-violet-300">
-                / WHAT WE DO
-              </p>
-              <h2 className="text-4xl font-semibold sm:text-5xl">
-                Solutions built for
-                <span className="block text-violet-300">what comes next.</span>
-              </h2>
-            </div>
-            <p className="max-w-sm text-sm leading-7 text-zinc-500">
-              We bring ideas to life through technology, combining creative
-              thinking with practical engineering.
-            </p>
-          </div>
-
-          <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <article
-                key={service.number}
-                className="group rounded-2xl border border-white/[0.08] bg-gradient-to-br from-white/[0.045] to-transparent p-8 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300/30 hover:bg-violet-400/[0.04] hover:shadow-[0_0_30px_rgba(167,139,250,0.15)] active:border-violet-300/40 active:bg-violet-400/[0.08] active:shadow-[0_0_30px_rgba(167,139,250,0.2)]"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-xs tracking-widest text-violet-300">
-                    {service.number} / SERVICE
-                  </span>
-                  <span className="text-3xl text-violet-300 transition group-hover:scale-110">
-                    {service.symbol}
-                  </span>
-                </div>
-                <h3 className="mt-9 text-2xl font-semibold">{service.title}</h3>
-                <p className="mt-4 min-h-[72px] text-sm leading-7 text-zinc-400">
-                  {service.description}
-                </p>
-                <div className="mt-7 flex flex-wrap gap-2">
-                  {service.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full border border-white/10 px-3 py-1.5 text-[10px] text-zinc-400"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            ))}
           </div>
         </div>
       </section>
@@ -691,6 +643,7 @@ export default function Home() {
 
       
       
+      
       {/* WORK */}
       <section id="work" className="mx-auto max-w-7xl px-6 py-28 lg:px-10">
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
@@ -714,43 +667,42 @@ export default function Home() {
           {projects.map((project) => (
             <article
               key={project.number}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#100E18] transition duration-300 hover:-translate-y-2 hover:border-violet-300/40"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#100E18] transition-all duration-300 hover:-translate-y-2 hover:border-violet-300/50 hover:shadow-[0_0_35px_rgba(167,139,250,0.18)] [@media(hover:none)]:border-violet-300/40 [@media(hover:none)]:shadow-[0_0_30px_rgba(167,139,250,0.16)]"
             >
-              
-{/* PROJECT IMAGE */}
-<div className="relative aspect-[5/4] overflow-hidden bg-white">
-  {project.number === "01" ? (
-    <Image
-      src="/images/agrorover-homepage.png"
-      alt="AgroRover Website Homepage"
-      fill
-      sizes="(max-width: 768px) 100vw, 50vw"
-      className="object-contain transition duration-500 group-hover:scale-[1.02]"
-    />
-  ) : project.number === "02" ? (
-    <Image
-      src="/images/customer-churn-dashboard.png"
-      alt="Customer Churn Prediction Dashboard"
-      fill
-      sizes="(max-width: 768px) 100vw, 50vw"
-      className="object-contain p-2 transition duration-500 group-hover:scale-[1.02]"
-    />
-  ) : project.number === "03" ? (
-    <Image
-      src="/images/campuschain-homepage.png"
-      alt="CampusChain Attendance Management Homepage"
-      fill
-      sizes="(max-width: 768px) 100vw, 50vw"
-      className="object-contain transition duration-500 group-hover:scale-[1.02]"
-    />
-  ) : (
-    <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-violet-950 via-[#19132A] to-[#0D1428]">
-      <span className="text-7xl font-light text-violet-200/60">
-        ⌘
-      </span>
-    </div>
-  )}
-</div>
+              {/* PROJECT IMAGE */}
+              <div className="relative aspect-[5/4] overflow-hidden bg-white">
+                {project.number === "01" ? (
+                  <Image
+                    src="/images/agrorover-homepage.png"
+                    alt="AgroRover Website Homepage"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-contain transition duration-500 group-hover:scale-[1.02]"
+                  />
+                ) : project.number === "02" ? (
+                  <Image
+                    src="/images/customer-churn-dashboard.png"
+                    alt="Customer Churn Prediction Dashboard"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-contain p-2 transition duration-500 group-hover:scale-[1.02]"
+                  />
+                ) : project.number === "03" ? (
+                  <Image
+                    src="/images/campuschain-homepage.png"
+                    alt="CampusChain Attendance Management Homepage"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-contain transition duration-500 group-hover:scale-[1.02]"
+                  />
+                ) : (
+                  <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-violet-950 via-[#19132A] to-[#0D1428]">
+                    <span className="text-7xl font-light text-violet-200/60">
+                      ⌘
+                    </span>
+                  </div>
+                )}
+              </div>
 
               {/* PROJECT DETAILS */}
               <div className="flex flex-1 flex-col p-6">
@@ -785,7 +737,7 @@ export default function Home() {
                       href={project.liveDemo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="block w-full rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-4 py-3 text-center text-sm font-semibold text-white transition hover:-translate-y-1"
+                      className="block w-full rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-4 py-3 text-center text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(167,139,250,0.3)] active:scale-95"
                     >
                       Live Demo ↗
                     </a>
@@ -796,6 +748,7 @@ export default function Home() {
           ))}
         </div>
       </section>
+
 
 
 
