@@ -212,7 +212,7 @@ export default function Home() {
             <div className="mt-10 flex flex-wrap gap-4">
               <a
                 href="#contact"
-                className="rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-violet-900/30 transition hover:-translate-y-1 hover:shadow-violet-500/30"
+                className="rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-violet-900/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-violet-500/40 active:scale-95 active:shadow-violet-500/40"
               >
                 Start a Project <span className="ml-2">↗</span>
               </a>
@@ -446,7 +446,7 @@ export default function Home() {
             {services.map((service) => (
               <article
                 key={service.number}
-                className="group rounded-2xl border border-white/[0.08] bg-gradient-to-br from-white/[0.045] to-transparent p-8 transition duration-300 hover:-translate-y-1 hover:border-violet-300/30 hover:bg-violet-400/[0.04]"
+                className="group rounded-2xl border border-white/[0.08] bg-gradient-to-br from-white/[0.045] to-transparent p-8 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300/30 hover:bg-violet-400/[0.04] hover:shadow-[0_0_30px_rgba(167,139,250,0.15)] active:border-violet-300/40 active:bg-violet-400/[0.08] active:shadow-[0_0_30px_rgba(167,139,250,0.2)]"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs tracking-widest text-violet-300">
@@ -477,215 +477,216 @@ export default function Home() {
       </section>
 
 
-      {/* PRICING */}
-      <section
-        id="pricing"
-        className="border-y border-white/[0.07] bg-[#0D0B14] py-28"
-      >
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+{/* PRICING */}
+<section
+  id="pricing"
+  className="border-y border-white/[0.07] bg-[#0D0B14] py-28"
+>
+  <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
-          {/* SECTION HEADING */}
-          <div className="mb-16 text-center">
-            <p className="mb-5 text-xs font-semibold tracking-[0.3em] text-violet-300">
-              / SIMPLE & TRANSPARENT PRICING
-            </p>
+    {/* SECTION HEADING */}
+    <div className="mb-16 text-center">
+      <p className="mb-5 text-xs font-semibold tracking-[0.3em] text-violet-300">
+        / SIMPLE & TRANSPARENT PRICING
+      </p>
 
-            <h2 className="text-4xl font-semibold sm:text-5xl">
-              Choose the right plan
-              <span className="block text-violet-300">
-                for your vision.
-              </span>
-            </h2>
+      <h2 className="text-4xl font-semibold sm:text-5xl">
+        Choose the right plan
+        <span className="block text-violet-300">
+          for your vision.
+        </span>
+      </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-zinc-400">
-              Flexible website development packages designed to help
-              individuals, startups and businesses grow digitally.
-            </p>
-          </div>
+      <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-zinc-400">
+        Flexible website development packages designed to help
+        individuals, startups and businesses grow digitally.
+      </p>
+    </div>
 
-          {/* PRICING CARDS */}
-          <div className="grid items-stretch gap-7 lg:grid-cols-3">
+    {/* PRICING CARDS */}
+    <div className="grid items-stretch gap-7 lg:grid-cols-3">
 
-            {/* STARTER */}
-            <article className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.025] p-7 transition duration-300 hover:-translate-y-2 hover:border-violet-300/40 sm:p-8">
+      {/* STARTER */}
+      <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.025] p-7 transition-all duration-300 hover:-translate-y-2 hover:border-violet-300/40 hover:shadow-[0_0_35px_rgba(167,139,250,0.16)] active:border-violet-300/40 active:bg-violet-400/[0.08] active:shadow-[0_0_35px_rgba(167,139,250,0.2)] [@media(hover:none)]:border-violet-300/40 [@media(hover:none)]:bg-violet-400/[0.04] [@media(hover:none)]:shadow-[0_0_35px_rgba(167,139,250,0.16)] sm:p-8">
+        <p className="text-xs font-semibold tracking-[0.2em] text-violet-300">
+          01 / STARTER
+        </p>
 
-              <p className="text-xs font-semibold tracking-[0.2em] text-violet-300">
-                01 / STARTER
-              </p>
+        <h3 className="mt-5 text-2xl font-semibold">
+          Landing Page
+        </h3>
 
-              <h3 className="mt-5 text-2xl font-semibold">
-                Landing Page
-              </h3>
+        <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
+          Best for individuals and small businesses
+        </p>
 
-              <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
-                Best for individuals and small businesses
-              </p>
-
-              <div className="mt-7">
-                <span className="text-4xl font-bold">₹4,999</span>
-              </div>
-
-              <div className="my-7 border-t border-white/10" />
-
-              <p className="mb-5 text-sm font-semibold">
-                What's included
-              </p>
-
-              <ul className="flex-1 space-y-4 text-sm text-zinc-400">
-                {[
-                  "Single-page website",
-                  "Responsive mobile design",
-                  "Basic UI/UX design",
-                  "Contact form",
-                  "Social media links",
-                  "Basic SEO setup",
-                  "1 revision round",
-                ].map((feature) => (
-                  <li key={feature} className="flex items-start gap-3">
-                    <span className="text-violet-300">✓</span>
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-
-              <p className="mt-8 border-t border-white/10 pt-5 text-xs text-zinc-400">
-                Estimated delivery: <span className="font-semibold text-violet-300">5–7 days</span>
-              </p>
-
-              <a
-                href="#contact"
-                className="mt-6 inline-flex justify-center rounded-full border border-violet-300/40 px-6 py-3.5 text-sm font-semibold text-violet-200 transition hover:bg-violet-400/10"
-              >
-                Get Started ↗
-              </a>
-            </article>
-
-            {/* PROFESSIONAL */}
-            <article className="relative flex flex-col rounded-3xl border border-violet-400/50 bg-gradient-to-b from-violet-500/[0.13] to-indigo-500/[0.04] p-7 shadow-2xl shadow-violet-950/20 transition duration-300 hover:-translate-y-2 sm:p-8">
-
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-5 py-2 text-[10px] font-bold tracking-widest text-white shadow-lg">
-                POPULAR
-              </div>
-
-              <p className="mt-3 text-xs font-semibold tracking-[0.2em] text-violet-300">
-                02 / PROFESSIONAL
-              </p>
-
-              <h3 className="mt-5 text-2xl font-semibold">
-                Business Website
-              </h3>
-
-              <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
-                Best for growing businesses and startups
-              </p>
-
-              <div className="mt-7">
-                <span className="text-4xl font-bold">₹9,999</span>
-              </div>
-
-              <div className="my-7 border-t border-violet-300/20" />
-
-              <p className="mb-5 text-sm font-semibold">
-                What's included
-              </p>
-
-              <ul className="flex-1 space-y-4 text-sm text-zinc-400">
-                {[
-                  "Up to 5 website pages",
-                  "Custom UI/UX design",
-                  "Fully responsive website",
-                  "Contact and enquiry forms",
-                  "WhatsApp integration",
-                  "Basic SEO optimisation",
-                  "Animations and interactions",
-                  "2 revision rounds",
-                ].map((feature) => (
-                  <li key={feature} className="flex items-start gap-3">
-                    <span className="text-violet-300">✓</span>
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-
-              <p className="mt-8 border-t border-violet-300/20 pt-5 text-xs text-zinc-400">
-                Estimated delivery: <span className="font-semibold text-violet-300">7–12 days</span>
-              </p>
-
-              <a
-                href="#contact"
-                className="mt-6 inline-flex justify-center rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-violet-900/30 transition hover:-translate-y-1"
-              >
-                Get Started ↗
-              </a>
-            </article>
-
-            {/* PREMIUM */}
-            <article className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.025] p-7 transition duration-300 hover:-translate-y-2 hover:border-violet-300/40 sm:p-8">
-
-              <p className="text-xs font-semibold tracking-[0.2em] text-violet-300">
-                03 / PREMIUM
-              </p>
-
-              <h3 className="mt-5 text-2xl font-semibold">
-                Custom Web Application
-              </h3>
-
-              <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
-                Best for established businesses and advanced projects
-              </p>
-
-              <div className="mt-7">
-                <span className="text-4xl font-bold">₹19,999+</span>
-              </div>
-
-              <div className="my-7 border-t border-white/10" />
-
-              <p className="mb-5 text-sm font-semibold">
-                What's included
-              </p>
-
-              <ul className="flex-1 space-y-4 text-sm text-zinc-400">
-                {[
-                  "Up to 10 pages (scope-based)",
-                  "Advanced UI/UX design",
-                  "Dynamic website functionality",
-                  "Database integration",
-                  "Admin dashboard (if required)",
-                  "Authentication (if required)",
-                  "API integration",
-                  "SEO and performance optimisation",
-                  "3 revision rounds",
-                ].map((feature) => (
-                  <li key={feature} className="flex items-start gap-3">
-                    <span className="text-violet-300">✓</span>
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-
-              <p className="mt-8 border-t border-white/10 pt-5 text-xs text-zinc-400">
-                Estimated delivery: <span className="font-semibold text-violet-300">15–25 days</span>
-              </p>
-
-              <a
-                href="#contact"
-                className="mt-6 inline-flex justify-center rounded-full border border-violet-300/40 px-6 py-3.5 text-sm font-semibold text-violet-200 transition hover:bg-violet-400/10"
-              >
-                Get Started ↗
-              </a>
-            </article>
-
-          </div>
-
-          {/* PRICING NOTE */}
-          <p className="mx-auto mt-10 max-w-3xl text-center text-xs leading-6 text-zinc-500">
-            All prices are starting estimates. Final pricing depends on
-            project requirements and scope. Domain, hosting and paid
-            third-party services may be charged separately.
-          </p>
-
+        <div className="mt-7">
+          <span className="text-4xl font-bold">₹4,999</span>
         </div>
-      </section>
+
+        <div className="my-7 border-t border-white/10" />
+
+        <p className="mb-5 text-sm font-semibold">
+          What's included
+        </p>
+
+        <ul className="flex-1 space-y-4 text-sm text-zinc-400">
+          {[
+            "Single-page website",
+            "Responsive mobile design",
+            "Basic UI/UX design",
+            "Contact form",
+            "Social media links",
+            "Basic SEO setup",
+            "1 revision round",
+          ].map((feature) => (
+            <li key={feature} className="flex items-start gap-3">
+              <span className="text-violet-300">✓</span>
+              {feature}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-8 border-t border-white/10 pt-5 text-xs text-zinc-400">
+          Estimated delivery: <span className="font-semibold text-violet-300">5–7 days</span>
+        </p>
+
+        <a
+          href="#contact"
+          className="mt-6 inline-flex justify-center rounded-full border border-violet-300/40 px-6 py-3.5 text-sm font-semibold text-violet-200 transition-all duration-300 hover:bg-violet-400/10 hover:shadow-[0_0_20px_rgba(167,139,250,0.2)] active:scale-95 active:bg-violet-400/20"
+        >
+          Get Started ↗
+        </a>
+      </article>
+
+      {/* PROFESSIONAL */}
+      <article className="group relative flex flex-col rounded-3xl border border-violet-400/50 bg-gradient-to-b from-violet-500/[0.13] to-indigo-500/[0.04] p-7 shadow-2xl shadow-violet-950/20 transition-all duration-300 hover:-translate-y-2 hover:border-violet-300/60 hover:shadow-[0_0_40px_rgba(167,139,250,0.2)] active:border-violet-300/60 active:shadow-[0_0_40px_rgba(167,139,250,0.25)] [@media(hover:none)]:border-violet-300/60 [@media(hover:none)]:shadow-[0_0_40px_rgba(167,139,250,0.2)] sm:p-8">
+
+        <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-5 py-2 text-[10px] font-bold tracking-widest text-white shadow-lg">
+          POPULAR
+        </div>
+
+        <p className="mt-3 text-xs font-semibold tracking-[0.2em] text-violet-300">
+          02 / PROFESSIONAL
+        </p>
+
+        <h3 className="mt-5 text-2xl font-semibold">
+          Business Website
+        </h3>
+
+        <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
+          Best for growing businesses and startups
+        </p>
+
+        <div className="mt-7">
+          <span className="text-4xl font-bold">₹9,999</span>
+        </div>
+
+        <div className="my-7 border-t border-violet-300/20" />
+
+        <p className="mb-5 text-sm font-semibold">
+          What's included
+        </p>
+
+        <ul className="flex-1 space-y-4 text-sm text-zinc-400">
+          {[
+            "Up to 5 website pages",
+            "Custom UI/UX design",
+            "Fully responsive website",
+            "Contact and enquiry forms",
+            "WhatsApp integration",
+            "Basic SEO optimisation",
+            "Animations and interactions",
+            "2 revision rounds",
+          ].map((feature) => (
+            <li key={feature} className="flex items-start gap-3">
+              <span className="text-violet-300">✓</span>
+              {feature}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-8 border-t border-violet-300/20 pt-5 text-xs text-zinc-400">
+          Estimated delivery: <span className="font-semibold text-violet-300">7–12 days</span>
+        </p>
+
+        <a
+          href="#contact"
+          className="mt-6 inline-flex justify-center rounded-full bg-gradient-to-r from-violet-500 to-indigo-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-violet-900/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-violet-500/40 active:scale-95 active:shadow-violet-500/50"
+        >
+          Get Started ↗
+        </a>
+      </article>
+
+
+      {/* PREMIUM */}
+      <article className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.025] p-7 transition-all duration-300 hover:-translate-y-2 hover:border-violet-300/40 hover:shadow-[0_0_35px_rgba(167,139,250,0.16)] active:border-violet-300/40 active:bg-violet-400/[0.08] active:shadow-[0_0_35px_rgba(167,139,250,0.2)] [@media(hover:none)]:border-violet-300/40 [@media(hover:none)]:bg-violet-400/[0.04] [@media(hover:none)]:shadow-[0_0_35px_rgba(167,139,250,0.16)] sm:p-8">
+
+        <p className="text-xs font-semibold tracking-[0.2em] text-violet-300">
+          03 / PREMIUM
+        </p>
+
+        <h3 className="mt-5 text-2xl font-semibold">
+          Custom Web Application
+        </h3>
+
+        <p className="mt-2 min-h-12 text-sm leading-6 text-zinc-400">
+          Best for established businesses and advanced projects
+        </p>
+
+        <div className="mt-7">
+          <span className="text-4xl font-bold">₹19,999+</span>
+        </div>
+
+        <div className="my-7 border-t border-white/10" />
+
+        <p className="mb-5 text-sm font-semibold">
+          What's included
+        </p>
+
+        <ul className="flex-1 space-y-4 text-sm text-zinc-400">
+          {[
+            "Up to 10 pages (scope-based)",
+            "Advanced UI/UX design",
+            "Dynamic website functionality",
+            "Database integration",
+            "Admin dashboard (if required)",
+            "Authentication (if required)",
+            "API integration",
+            "SEO and performance optimisation",
+            "3 revision rounds",
+          ].map((feature) => (
+            <li key={feature} className="flex items-start gap-3">
+              <span className="text-violet-300">✓</span>
+              {feature}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-8 border-t border-white/10 pt-5 text-xs text-zinc-400">
+          Estimated delivery: <span className="font-semibold text-violet-300">15–25 days</span>
+        </p>
+
+        <a
+          href="#contact"
+          className="mt-6 inline-flex justify-center rounded-full border border-violet-300/40 px-6 py-3.5 text-sm font-semibold text-violet-200 transition-all duration-300 hover:bg-violet-400/10 hover:shadow-[0_0_20px_rgba(167,139,250,0.2)] active:scale-95 active:bg-violet-400/20"
+        >
+          Get Started ↗
+        </a>
+      </article>
+
+    </div>
+
+    {/* PRICING NOTE */}
+    <p className="mx-auto mt-10 max-w-3xl text-center text-xs leading-6 text-zinc-500">
+      All prices are starting estimates. Final pricing depends on
+      project requirements and scope. Domain, hosting and paid
+      third-party services may be charged separately.
+    </p>
+
+  </div>
+</section>
+
 
 
       
