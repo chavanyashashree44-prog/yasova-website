@@ -414,7 +414,7 @@ export default function Home() {
                 </a>
 
                 <a
-                  href="https://sofiya234.github.io/portfolio-website/"
+                  href="https://sofiyamujawar.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition hover:text-purple-300"
